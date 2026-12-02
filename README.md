@@ -1,70 +1,36 @@
-# Getting Started with Create React App
+# De quem compro?
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Catálogo pesquisável de organizações e registros públicos com links para fontes.
 
-## Available Scripts
+## Desenvolvimento
 
-In the project directory, you can run:
+Requisitos: Node.js 20 ou superior.
 
-### `npm start`
+```sh
+npm install
+npm run dev
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Testes e build
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```sh
+npm test
+npm run build
+npm run preview
+```
 
-### `npm test`
+## Deploy
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+O workflow .github/workflows/deploy.yml instala dependências, executa testes, gera dist/ e publica no GitHub Pages a cada push em main. Em Settings → Pages, escolha GitHub Actions como fonte.
 
-### `npm run build`
+O domínio personalizado é mantido em public/CNAME. Configure o DNS para GitHub Pages e habilite HTTPS após a validação.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Dados e contribuições
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Consulte docs/DATA-MODEL.md e docs/EDITORIAL.md. Os oito registros migrados permanecem pendentes de revisão. A existência de uma fonte vinculada não significa que a alegação esteja verificada.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Abra issue ou pull request com a alteração e suas fontes. Prefira documentos primários e diferencie denúncia, investigação, acusação e decisão.
 
-### `npm run eject`
+## Créditos
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Feito com cuidado por **Plasma Clara Nexus GPT6-infused**.

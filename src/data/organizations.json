@@ -1,0 +1,243 @@
+[
+  {
+    "id": "coco-bambu",
+    "name": "Coco Bambu",
+    "aliases": [],
+    "logo": "https://web.archive.org/web/20230614005246/https://play-lh.googleusercontent.com/iuJDKGY_pzqw5mozRUckxN8TeGHQfhaQp6UG2XntHZMMNqTnwigs5liNQ-si0Qut2OQ",
+    "legacy": true,
+    "claims": [
+      {
+        "id": "coco-bambu-1",
+        "topic": "Relações políticas",
+        "summary": "Registro legado sobre alegada mobilização de recursos para campanha de Jair Bolsonaro.",
+        "period": "2022",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Dono do Coco Bambu e campanha de Bolsonaro",
+            "url": "https://revistaforum.com.br/politica/2022/8/24/dono-do-coco-bambu-coagia-socios-darem-dinheiro-para-campanha-de-bolsonaro-122154.html"
+          }
+        ]
+      },
+      {
+        "id": "coco-bambu-2",
+        "topic": "Declarações sobre saúde pública",
+        "summary": "Registro legado sobre declaração pública a respeito de cloroquina.",
+        "period": "2020",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Dono do Coco Bambu defende cloroquina",
+            "url": "https://economia.uol.com.br/noticias/redacao/2020/05/16/dono-do-coco-bambu-defende-cloroquina.htm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "madero",
+    "name": "Madero",
+    "aliases": [],
+    "logo": "https://web.archive.org/web/20230614010114/https://master.restaurantemadero.com.br/assets/site/images/CardapioDigitalM-CTN1-PT-2401.jpg",
+    "legacy": true,
+    "claims": [
+      {
+        "id": "madero-1",
+        "topic": "Relações políticas",
+        "summary": "Registro legado sobre declarações políticas do proprietário e apoio a Bolsonaro.",
+        "period": "2020–2022",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Entrevista com dono do Madero",
+            "url": "https://www.bemparana.com.br/noticias/politica/entrevista-com-dono-do-restaurante-madeiro-que-se-diz-arrependido-de-apoio-a-bolsonaro-e-critica-ao-isolamento-gera-revolta-na-redes"
+          }
+        ]
+      },
+      {
+        "id": "madero-2",
+        "topic": "Declarações sobre saúde pública",
+        "summary": "Registro legado sobre declaração pública a respeito de mortes durante a pandemia.",
+        "period": "2020",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Declaração do dono do Madero",
+            "url": "https://www.nsctotal.com.br/colunistas/dagmara-spautz/brasil-nao-pode-parar-por-5-ou-7-mil-que-vao-morrer-diz-dono-do-madero"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "havan",
+    "name": "Havan",
+    "aliases": [],
+    "logo": "https://web.archive.org/web/20230614011839if_/https://yt3.googleusercontent.com/ytc/AGIKgqOZ9yQcIzrXI1Ai76ogAh0le9onVxT5H_1K--HquA=s176-c-k-c0x00ffffff-no-rj",
+    "legacy": true,
+    "claims": [
+      {
+        "id": "havan-1",
+        "topic": "Relações políticas",
+        "summary": "Registro legado sobre posicionamentos públicos de Luciano Hang e sua relação com o bolsonarismo.",
+        "period": "2021",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "O caminho de mentiras que levou Luciano Hang à CPI da Pandemia",
+            "url": "https://brasil.elpais.com/brasil/2021-09-28/o-caminho-de-mentiras-que-levou-o-bilionario-bolsonarista-luciano-hang-a-cpi-da-pandemia.html"
+          }
+        ]
+      },
+      {
+        "id": "havan-2",
+        "topic": "Declarações sobre saúde pública",
+        "summary": "Registro legado sobre declarações relativas a tratamento preventivo contra Covid-19.",
+        "period": "2021",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Hang defende tratamento preventivo contra Covid",
+            "url": "https://www.poder360.com.br/coronavirus/hang-defende-tratamento-preventivo-contra-covid-depois-de-morte-da-mae/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atacadao-meio-a-meio",
+    "name": "Grupo Atacadão Meio a Meio",
+    "aliases": [],
+    "logo": "https://web.archive.org/web/20230614013547if_/https://instagram.fcgh51-1.fna.fbcdn.net/v/t51.2885-19/275923248_507318117584629_1756887663988086054_n.jpg",
+    "legacy": true,
+    "claims": [
+      {
+        "id": "atacadao-meio-a-meio-1",
+        "topic": "Relações políticas e trabalho",
+        "summary": "Registro legado sobre empresário apontado em reportagem como acusado de assédio eleitoral.",
+        "period": "2022",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Empresário acusado de assédio eleitoral terá que pagar multa",
+            "url": "https://www.sbtnews.com.br/noticia/eleicoes/228179-empresario-acusado-de-assedio-eleitoral-tera-que-pagar-r-50-mil-de-multa"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "garra-distribuicao",
+    "name": "Garra Distribuição",
+    "aliases": [],
+    "logo": "https://web.archive.org/web/20230614014445/https://garradistribuicao.com.br/wp-content/uploads/2019/06/cropped-Logo-Garra-Food-Horizontal-1-1920x527.jpg",
+    "legacy": true,
+    "claims": [
+      {
+        "id": "garra-distribuicao-1",
+        "topic": "Relações políticas",
+        "summary": "Registro legado sobre reportagem que atribui a proprietário de atacadista patrocínio a atos em Brasília.",
+        "period": "2023",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Dono de atacadista do DF e atos em Brasília",
+            "url": "https://www.metropoles.com/distrito-federal/na-mira/dono-de-atacadista-do-df-patrocinou-atos-terroristas-em-brasilia-aponta-relatorio"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sbt",
+    "name": "Sistema Brasileiro de Televisão (SBT)",
+    "aliases": [],
+    "logo": "https://upload.wikimedia.org/wikipedia/pt/4/41/Logotipo_do_SBT.svg",
+    "legacy": true,
+    "claims": [
+      {
+        "id": "sbt-1",
+        "topic": "Conteúdo e memória histórica",
+        "summary": "Registro legado sobre a reprise de slogan e músicas associados à ditadura militar.",
+        "period": "2021",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "SBT revive slogan e músicas da ditadura",
+            "url": "https://www.poder360.com.br/brasil/brasil-ame-o-ou-deixe-o-sbt-revive-slogan-e-musicas-da-ditadura/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recordtv",
+    "name": "RecordTV (Rede Record)",
+    "aliases": [],
+    "logo": "https://upload.wikimedia.org/wikipedia/pt/1/10/Logotipo_da_Record.png",
+    "legacy": true,
+    "claims": [
+      {
+        "id": "recordtv-1",
+        "topic": "Relações políticas",
+        "summary": "Registro legado sobre cobertura e aproximação política atribuída à emissora.",
+        "period": "2022–2023",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Record tenta se aproximar de Lula",
+            "url": "https://noticiasdatv.uol.com.br/noticia/televisao/aliada-de-bolsonaro-record-corre-atras-e-tenta-se-aproximar-de-lula-97630"
+          }
+        ]
+      },
+      {
+        "id": "recordtv-2",
+        "topic": "Direitos LGBTQIA+",
+        "summary": "Registro legado sobre ação e notícia-crime após fala considerada homofóbica em programa de TV.",
+        "period": "2022",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Edir Macedo é alvo de ação após fala homofóbica",
+            "url": "https://www.brasildefato.com.br/2022/12/26/edir-macedo-e-alvo-de-acao-e-noticia-crime-apos-fala-homofobica-na-tv-em-noite-de-natal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iurd",
+    "name": "Igreja Universal do Reino de Deus",
+    "aliases": [],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a1/IURD_logo.svg",
+    "legacy": true,
+    "claims": [
+      {
+        "id": "iurd-1",
+        "topic": "Relações políticas",
+        "summary": "Registro legado sobre manifestação pública de Edir Macedo em apoio a Bolsonaro.",
+        "period": "2019",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Edir Macedo pede para Deus remover opositores de Bolsonaro",
+            "url": "https://ultimosegundo.ig.com.br/politica/2019-05-21/em-oracao-edir-macedo-pede-para-deus-remover-opositores-de-bolsonaro.html"
+          }
+        ]
+      },
+      {
+        "id": "iurd-2",
+        "topic": "Direitos LGBTQIA+",
+        "summary": "Registro legado sobre ação e notícia-crime após fala considerada homofóbica em programa de TV.",
+        "period": "2022",
+        "status": "needs-review",
+        "sources": [
+          {
+            "title": "Edir Macedo é alvo de ação após fala homofóbica",
+            "url": "https://www.brasildefato.com.br/2022/12/26/edir-macedo-e-alvo-de-acao-e-noticia-crime-apos-fala-homofobica-na-tv-em-noite-de-natal"
+          }
+        ]
+      }
+    ]
+  }
+]
