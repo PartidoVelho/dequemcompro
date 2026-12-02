@@ -23,6 +23,8 @@ jobs:
       - run: npm install
       - run: npm test
       - run: npm run build
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
